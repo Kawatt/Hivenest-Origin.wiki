@@ -4,8 +4,11 @@
 
 Provides a storage for entities similar to a beehive. Entities are ordered by insertion.
 
+> [!NOTE]
+> In the context of this power type, the 'actor' will be the entity that has the power while the 'target' will be the entities within the set.
+
 > [!WARNING]
-> warning about entity stopping existing  
+> warning about entity stopping existing for further bientity actions. (Try to execute at the start of next tick?)  
 > Furthermore, the entity released will have a different UUID from the stored one. Not all of the entity's information will be saved, like scoreboards (what about powers?).
 
 Type ID: `hivenestkwt:entity_storage`
