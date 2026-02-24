@@ -1,1 +1,28 @@
-power types here
+# Entity Storage
+
+[Power Type](https://origins.readthedocs.io/en/latest/types/power_types/)
+
+Provides a storage for entities similar to a beehive.
+
+> [!WARNING]
+> warning about entity stopping existing  
+> Furthermore, the entity released will have a different UUID from the stored one. Not all of the entity's information will be saved, like scoreboards (what about powers?).
+
+Type ID: `hivenestkwt:entity_storage`
+
+Field | Type | Default | Description
+-- | -- | -- | --
+action_on_add | [Entity Action](https://origins.readthedocs.io/en/latest/types/entity_action_types/) | *optional* | If specified, this bi-entity action will be executed on either or both the 'actor' and the 'target' upon the 'target' being added to the storage.
+action_on_remove | [Bi-entity Action](https://origins.readthedocs.io/en/latest/types/bientity_action_types/) | *optional* | If specified, this bi-entity action will be executed on either or both the 'actor' and the 'target' upon the 'target' being removed from the storage.
+
+Examples
+
+```json
+{
+    "type": "hivenestkwt:entity_storage"
+}
+```
+
+This example simply provides a storage. 
+
+(add another example with actions)
