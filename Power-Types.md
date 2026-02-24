@@ -2,7 +2,7 @@
 
 [Power Type](https://origins.readthedocs.io/en/latest/types/power_types/)
 
-Provides a storage for entities similar to a beehive.
+Provides a storage for entities similar to a beehive. Entities are ordered by insertion.
 
 > [!WARNING]
 > warning about entity stopping existing  
