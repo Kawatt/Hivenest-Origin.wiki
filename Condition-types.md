@@ -51,7 +51,10 @@ Examples:
 
 [Block Condition Type](https://origins.readthedocs.io/en/latest/types/block_condition_types/)
 
-Checks if the block in the direction this block is looking at fulfills a specifiedcondition.
+Checks if the block in the direction this block is looking at fulfills a specified condition.
+
+> [!NOTE]
+> If the block doesn't have a `facing` property, this condition will always return `false`. Make sure to use [Block State (Block Condition Type)](https://origins.readthedocs.io/en/latest/types/block_condition_types/block_state/).
 
 Type ID: `hivenestkwt:facing_at_block`
 
