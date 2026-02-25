@@ -1,6 +1,6 @@
 # Remove Strategy
 
-[String](https://origins.readthedocs.io/en/latest/types/data_types/string/) that defines which entity is to be removed from a storage. Only used in the [Remove From Entity Storage](Action Types#Entity Action Types#Remove From Entity Storage) (Entity Action Type).
+[String](https://origins.readthedocs.io/en/latest/types/data_types/string/) that defines which entity is to be removed from a storage. Only used in the [Remove From Entity Storage](https://github.com/Kawatt/Hivenest-Origin/wiki/Action-Types#remove-from-entity-storage) (Entity Action Type).
 
 Value | Description
 -- | --
