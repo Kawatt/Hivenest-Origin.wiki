@@ -11,7 +11,7 @@ Type ID: `hivenestkwt:remove_from_entity_storage`
 Field | Type | Default | Description
 -- | -- | -- | --
 storage | [Identifier](https://origins.readthedocs.io/en/latest/types/data_types/identifier/) |  | The ID of the power to add the target entity into.
-strategy | [Remove Strategy](link to the data type) |  | Determines which entity from the 
+strategy | [Remove Strategy](https://github.com/Kawatt/Hivenest-Origin/wiki/Data-Types#remove-strategy) |  | Determines which entity from the 
 
 Examples
 
