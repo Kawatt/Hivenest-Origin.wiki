@@ -4,23 +4,134 @@
 
 [Entity Action Type](https://origins.readthedocs.io/en/latest/types/entity_action_types/)
 
-Removes an entity from the user's storage, spawning it in the world.
+Removes an entity from an user's [Entity Storage (Power Type)](https://github.com/Kawatt/Hivenest-Origin/wiki/Power-Types#entity-storage), spawning it in the world.
 
 Type ID: `hivenestkwt:remove_from_entity_storage`
 
 Field | Type | Default | Description
 -- | -- | -- | --
-storage | [Identifier](https://origins.readthedocs.io/en/latest/types/data_types/identifier/) |  | The ID of the power to add the target entity into.
-strategy | [Remove Strategy](https://github.com/Kawatt/Hivenest-Origin/wiki/Data-Types#remove-strategy) |  | Determines which entity from the 
+`storage` | [Identifier](https://origins.readthedocs.io/en/latest/types/data_types/identifier/) |  | The ID of the entity storage power to remove the entity from.
+`strategy` | [Remove Strategy](https://github.com/Kawatt/Hivenest-Origin/wiki/Data-Types#remove-strategy) |  | Determines how to choose which entity of the storage is going to be removed.
 
 Examples
 
 ```json
 {
-    "type": "hivenestkwt:entity_storage"
+    "type": "hivenestkwt:remove_from_entity_storage",
+    "storage": "example:beehive",
+    "strategy": "first"
 }
 ```
 
-This example simply provides a storage. 
+This example will spawn the first entity that was added to the entity storage power `example:beehive` (`data/example/powers/beehive.json`), removing it from the storage.
 
-(add another example with actions)
+# Bi-Entity Action Types
+
+## Add To Entity Storage
+
+[Bi-entity Action Type](https://origins.readthedocs.io/en/latest/types/bientity_action_types/)
+
+Adds the target entity from the actor's [Entity Storage (Power Type)](https://github.com/Kawatt/Hivenest-Origin/wiki/Power-Types#entity-storage), despawning it from the world.
+
+Type ID: `hivenestkwt:add_to_entity_storage`
+
+Field | Type | Default | Description
+-- | -- | -- | --
+`storage` | [Identifier](https://origins.readthedocs.io/en/latest/types/data_types/identifier/) |  | The ID of the entity storage power to add the target entity into.
+`time_limit` | [Integer](https://origins.readthedocs.io/en/latest/types/data_types/integer/) | *optional* | WIP 
+
+Examples
+
+```json
+{
+    "type": "hivenestkwt:add_to_entity_storage",
+    "storage": "example:beehive"
+}
+```
+
+This example will add the target entity to the actor's storage power `example:beehive` (`data/example/powers/beehive.json`).
+
+## Give Stack
+
+[Bi-entity Action Type](https://origins.readthedocs.io/en/latest/types/bientity_action_types/)
+
+WIP
+
+Moves a stack from one of the actor's slots to one of the target's slots. Similar to the [Item Command](https://minecraft.wiki/w/Commands/item).
+
+Type ID: `hivenestkwt:give_stack`
+
+Field | Type | Default | Description
+-- | -- | -- | --
+`actor_slot` | [Item Slot](https://origins.readthedocs.io/en/latest/types/data_types/item_slot/) |  | Slot to take the stack from.
+`target_slot` | [Item Slot](https://origins.readthedocs.io/en/latest/types/data_types/item_slot/) |  | Slot to insert the stack to.
+`item_action` | [Item Action Type] | *optional* | WIP The item action type to execute on the item stack that is being moved.
+
+Examples
+
+```json
+{
+    "type": "hivenestkwt:give_stack",
+    "actor_slot": "weapon.mainhand",
+    "target_slot": "armor.head"
+}
+```
+
+This example will move the actor's main-hand item stack into the target's head armor slot.
+
+# Block Action Types
+
+## Block Facing At
+
+[Block Action Type](https://origins.readthedocs.io/en/latest/types/block_action_types/)
+
+Executes a [Block Action Type](https://origins.readthedocs.io/en/latest/types/block_action_types/) at the block this block is looking at.
+
+> [!NOTE]
+> If the block doesn't have a `facing` property, this action will not execute `false`. Make sure to use [Block State (Block Condition Type)](https://origins.readthedocs.io/en/latest/types/block_condition_types/block_state/).
+
+Type ID: `hivenestkwt:block_facing_at`
+
+Field | Type | Default | Description
+-- | -- | -- | --
+block_action | [Block Action Type](https://origins.readthedocs.io/en/latest/types/block_action_types/) |   | The action to execute at the block the original block is looking at.
+distance | [Integer](https://origins.readthedocs.io/en/latest/types/data_types/integer/) | 1 | How far away from the original block should the action be executed. Negative values are allowed.
+
+Examples
+
+```json
+{
+    "type": "hivenestkwt:block_facing_at",
+    "distance": 2,
+    "block_action": {
+        "type": "apoli:set_block",
+        "block": "minecraft:gold_block"
+    }
+}
+```
+
+This example will place a gold block two blocks in the direction the origin block is looking at.
+
+## Spawn All Entities From Beehive
+
+[Block Action Type](https://origins.readthedocs.io/en/latest/types/block_action_types/)
+
+When executed on a beehive or beenest, it forces it to spawn all entities inside it.
+
+Type ID: `hivenestkwt:spawn_all_entities_from_beehive`
+
+Field | Type | Default | Description
+-- | -- | -- | --
+`entity_action` | [Entity Action Type](https://origins.readthedocs.io/en/latest/types/entity_action_types/) |   | The entity action to execute on the spawned entities.
+`cannot_enter_hive_ticks` | [Integer](https://origins.readthedocs.io/en/latest/types/data_types/integer/) | 400 | If the entity is a bee, the amount of ticks until it can enter a beehive again.
+
+Examples
+
+```json
+{
+    "type": "hivenestkwt:spawn_all_entities_from_beehive"
+}
+```
+
+This example will spawn all entities from the block.
+
