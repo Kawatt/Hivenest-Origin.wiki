@@ -18,7 +18,7 @@ Field | Type | Default | Description
 action_on_add | [Entity Action](https://origins.readthedocs.io/en/latest/types/entity_action_types/) | *optional* | If specified, this bi-entity action will be executed on either or both the 'actor' and the 'target' upon the 'target' being added to the storage.
 action_on_remove | [Bi-entity Action](https://origins.readthedocs.io/en/latest/types/bientity_action_types/) | *optional* | If specified, this bi-entity action will be executed on either or both the 'actor' and the 'target' upon the 'target' being removed from the storage.
 
-Examples
+Examples:
 
 ```json
 {
@@ -29,3 +29,21 @@ Examples
 This example simply provides a storage. 
 
 (add another example with actions)
+
+# Bee Friend
+
+[Power Type](https://origins.readthedocs.io/en/latest/types/power_types/)
+
+Prevents bees from getting angry at the power holder.
+
+Type ID: `hivenestkwt:bee_friend`
+
+No fields.
+
+Examples:
+
+```json
+{
+    "type": "hivenestkwt:bee_friend"
+}
+```
