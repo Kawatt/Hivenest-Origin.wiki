@@ -96,13 +96,13 @@ Examples
 
 This example will make the target(s) get angry at the actor.
 
-## Give Stack
+## Copy Stack To
 
 [Bi-entity Action Type](https://origins.readthedocs.io/en/latest/types/bientity_action_types/)
 
 Moves a stack from one of the actor's slots to one of the target's slots. It does not remove the item from the actor.
 
-Type ID: `hivenestkwt:give_stack`
+Type ID: `hivenestkwt:copy_stack_to`
 
 Field | Type | Default | Description
 -- | -- | -- | --
