@@ -24,18 +24,18 @@ Examples:
 {
     "type": "hivenestkwt:entity_storage",
     "action_on_add": {
-	"type": "apoli:actor_action",
-	"action": {
-	    "type": "apoli:play_sound",
-	    "sound": "minecraft:block.beehive.enter"
-	}
+        "type": "apoli:actor_action",
+        "action": {
+            "type": "apoli:play_sound",
+            "sound": "minecraft:block.beehive.enter"
+        }
     },
     "action_on_remove": {
-	"type": "apoli:actor_action",
-	"action": {
-	    "type": "apoli:play_sound",
-	    "sound": "minecraft:block.beehive.exit"
-	}
+        "type": "apoli:actor_action",
+        "action": {
+            "type": "apoli:play_sound",
+            "sound": "minecraft:block.beehive.exit"
+        }
     }
 }
 ```
