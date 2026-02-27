@@ -80,7 +80,7 @@ This example will add the target entity to the actor's storage power `example:be
 
 WIP
 
-Moves a stack from one of the actor's slots to one of the target's slots. Similar to the [Item Command](https://minecraft.wiki/w/Commands/item).
+Moves a stack from one of the actor's slots to one of the target's slots. Similar to the [Item Command](https://minecraft.wiki/w/Commands/item). It does not remove the item from the actor.
 
 Type ID: `hivenestkwt:give_stack`
 
@@ -88,7 +88,8 @@ Field | Type | Default | Description
 -- | -- | -- | --
 `actor_slot` | [Item Slot](https://origins.readthedocs.io/en/latest/types/data_types/item_slot/) |  | Slot to take the stack from.
 `target_slot` | [Item Slot](https://origins.readthedocs.io/en/latest/types/data_types/item_slot/) |  | Slot to insert the stack to.
-`item_action` | [Item Action Type] | *optional* | WIP The item action type to execute on the item stack that is being moved.
+
+This power has as many fields as [Replace Item](https://origins.readthedocs.io/en/latest/types/entity_action_types/replace_inventory/) that affect the item given to the target, but they remain untested, so WIP
 
 Examples
 
