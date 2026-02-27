@@ -22,13 +22,25 @@ Examples:
 
 ```json
 {
-    "type": "hivenestkwt:entity_storage"
+    "type": "hivenestkwt:entity_storage",
+    "action_on_add": {
+	"type": "apoli:actor_action",
+	"action": {
+	    "type": "apoli:play_sound",
+	    "sound": "minecraft:block.beehive.enter"
+	}
+    },
+    "action_on_remove": {
+	"type": "apoli:actor_action",
+	"action": {
+	    "type": "apoli:play_sound",
+	    "sound": "minecraft:block.beehive.exit"
+	}
+    }
 }
 ```
 
-This example simply provides a storage. 
-
-(add another example with actions)
+This example provides a storage. It will play the sound `minecraft:block.beehive.enter` when an entity is added to it and a `minecraft:block.beehive.exit` sound when an entity is removed from it.
 
 # Bee Friend
 
