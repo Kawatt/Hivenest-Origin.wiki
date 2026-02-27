@@ -132,7 +132,7 @@ This example will copy the actor's main-hand item stack into the target's head a
 Executes a [Block Action Type](https://origins.readthedocs.io/en/latest/types/block_action_types/) at the block this block is looking at.
 
 > [!NOTE]
-> If the block doesn't have a `facing` property, this action will not execute `false`. Make sure to use [Block State (Block Condition Type)](https://origins.readthedocs.io/en/latest/types/block_condition_types/block_state/).
+> If the block doesn't have a `facing` property, this action will not execute. Make sure to use [Block State (Block Condition Type)](https://origins.readthedocs.io/en/latest/types/block_condition_types/block_state/).
 
 Type ID: `hivenestkwt:block_facing_at`
 
@@ -160,7 +160,7 @@ This example will place a gold block two blocks in the direction the origin bloc
 
 [Block Action Type](https://origins.readthedocs.io/en/latest/types/block_action_types/)
 
-When executed on a beehive or beenest, it forces it to spawn all entities inside it.
+When executed on a beehive or bee nest, it forces it to spawn all entities inside it.
 
 Type ID: `hivenestkwt:spawn_all_entities_from_beehive`
 
