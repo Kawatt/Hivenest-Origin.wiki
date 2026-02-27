@@ -25,6 +25,29 @@ Examples
 
 This example will spawn the first entity that was added to the entity storage power `example:beehive` (`data/example/powers/beehive.json`), removing it from the storage.
 
+## Apply Sus Effect From Held Item
+
+[Entity Action Type](https://origins.readthedocs.io/en/latest/types/entity_action_types/)
+
+Applies the effect that the held item would give if used to craft a suspicious stew. If the block of the item does not implement `SuspiciousStewIngredient`, it will fail.
+
+Type ID: `hivenestkwt:apply_sus_effect_from_held_item`
+
+Field | Type | Default | Description
+-- | -- | -- | --
+`equipment_slot` | [String](https://origins.readthedocs.io/en/latest/types/data_types/string/) |  | Determines which equipment slot to check for the item. Accepts `"mainhand"`, `"offhand"`, `"head"`, `"chest"`, `"legs"`, `"feet"`.
+
+Examples
+
+```json
+{
+    "type": "hivenestkwt:apply_sus_effect_from_held_item",
+    "equipment_slot": "mainhand"
+}
+```
+
+This example will give the entity the effect that would be applied by a suspicious stew crafted with said item.
+
 # Bi-Entity Action Types
 
 ## Add To Entity Storage
