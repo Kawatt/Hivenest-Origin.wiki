@@ -119,7 +119,7 @@ Examples
 
 [Item Condition Type](https://origins.readthedocs.io/en/latest/types/item_condition_types/)
 
-Checks if the item's block extends `SuspiciousStewIngredient`.
+Checks if the item's block implements `SuspiciousStewIngredient`.
 
 Type ID: `hivenestkwt:is_suspicious_ingredient`
 
