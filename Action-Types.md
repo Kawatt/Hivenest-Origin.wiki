@@ -74,13 +74,33 @@ Examples
 
 This example will add the target entity to the actor's storage power `example:beehive` (`data/example/powers/beehive.json`).
 
+## Anger Target
+
+[Bi-entity Action Type](https://origins.readthedocs.io/en/latest/types/bientity_action_types/)
+
+If the target entity implements Angerable, they will get angry at the actor.
+
+Type ID: `hivenestkwt:anger_target`
+
+Field | Type | Default | Description
+-- | -- | -- | --
+`time` | [Integer](https://origins.readthedocs.io/en/latest/types/data_types/integer/) | 400 | For how long the target will be angry at the actor
+
+Examples
+
+```json
+{
+    "type": "hivenestkwt:anger_target"
+}
+```
+
+This example will make the target(s) get angry at the actor.
+
 ## Give Stack
 
 [Bi-entity Action Type](https://origins.readthedocs.io/en/latest/types/bientity_action_types/)
 
-WIP
-
-Moves a stack from one of the actor's slots to one of the target's slots. Similar to the [Item Command](https://minecraft.wiki/w/Commands/item). It does not remove the item from the actor.
+Moves a stack from one of the actor's slots to one of the target's slots. It does not remove the item from the actor.
 
 Type ID: `hivenestkwt:give_stack`
 
@@ -101,7 +121,7 @@ Examples
 }
 ```
 
-This example will move the actor's main-hand item stack into the target's head armor slot.
+This example will copy the actor's main-hand item stack into the target's head armor slot.
 
 # Block Action Types
 
@@ -146,7 +166,7 @@ Type ID: `hivenestkwt:spawn_all_entities_from_beehive`
 
 Field | Type | Default | Description
 -- | -- | -- | --
-`entity_action` | [Entity Action Type](https://origins.readthedocs.io/en/latest/types/entity_action_types/) |   | The entity action to execute on the spawned entities.
+`entity_action` | [Entity Action Type](https://origins.readthedocs.io/en/latest/types/entity_action_types/) | *optional* | The entity action to execute on the spawned entities.
 `cannot_enter_hive_ticks` | [Integer](https://origins.readthedocs.io/en/latest/types/data_types/integer/) | 400 | If the entity is a bee, the amount of ticks until it can enter a beehive again.
 
 Examples
