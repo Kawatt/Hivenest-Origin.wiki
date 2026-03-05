@@ -78,13 +78,11 @@ This example will add the target entity to the actor's storage power `example:be
 
 [Bi-entity Action Type](https://origins.readthedocs.io/en/latest/types/bientity_action_types/)
 
-If the target entity implements Angerable, they will get angry at the actor.
+If the target entity has a Revenge Goal, they will get attack at the actor.
 
 Type ID: `hivenestkwt:anger_target`
 
-Field | Type | Default | Description
--- | -- | -- | --
-`time` | [Integer](https://origins.readthedocs.io/en/latest/types/data_types/integer/) | 400 | For how long the target will be angry at the actor
+No Fields.
 
 Examples
 
