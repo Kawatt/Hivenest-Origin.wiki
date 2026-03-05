@@ -78,7 +78,7 @@ This example will add the target entity to the actor's storage power `example:be
 
 [Bi-entity Action Type](https://origins.readthedocs.io/en/latest/types/bientity_action_types/)
 
-If the target entity has a Revenge Goal, they will get attack at the actor.
+If the target entity has a Revenge Goal, they will attack at the actor.
 
 Type ID: `hivenestkwt:anger_target`
 
